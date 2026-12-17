@@ -189,6 +189,10 @@ node scripts/smoke.discovery.mjs   # static (pre-credential) and live discovery 
 `dist/` is committed for OpenClaw installs; regenerate it with `npm run build` after any source
 change (CI checks freshness).
 
+## Related projects
+
+Other Muse Code integrations: [dsh-muse-code](https://github.com/TheStreamCode/dsh-muse-code) for DeepSeek Harness, [hermes-muse-code](https://github.com/TheStreamCode/hermes-muse-code) for Hermes Agent, and [opencode-muse-auth](https://github.com/TheStreamCode/opencode-muse-auth) for opencode. For Command Code models in OpenClaw, see [openclaw-command-code](https://github.com/TheStreamCode/openclaw-command-code).
+
 ## Support
 
 Usage questions belong in Discussions, reproducible defects in Issues (bug report form). See
